@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumi Resale | Order Complete</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="auth-state-guest">
+    <header class="navbar">
+      <div class="brand"><a href="./index.html">Lumi Resale</a></div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-icon-link" href="./index.html" aria-label="Home">
+          <span class="nav-icon" aria-hidden="true">🏠</span><span>Home</span>
+        </a>
+        <a class="nav-icon-link" href="./cart.html" aria-label="Cart">
+          <span class="nav-icon" aria-hidden="true">🛒</span><span>Cart</span>
+          <span class="cart-count-badge hidden" data-cart-count>0</span>
+        </a>
+      </nav>
+      <div class="navbar-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark mode</button>
+      </div>
+    </header>
+
+    <main class="layout layout-single">
+      <section class="shop cart-shop order-complete-shop">
+        <div class="section-header auth-page-card">
+          <h1>Order completed</h1>
+          <p>Thanks for your purchase. Your order has been placed successfully.</p>
+
+          <div class="cart-summary" role="status" aria-live="polite">
+            <p class="cart-total-line">
+              Your cart has been cleared. Redirecting to home in
+              <strong id="redirect-countdown">5</strong>
+              seconds...
+            </p>
+            <div class="cart-summary-actions">
+              <a class="cart-continue-link" href="./index.html">Go to home now</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const CART_STORAGE_KEY = "lumiResaleCart";
+      localStorage.setItem(CART_STORAGE_KEY, JSON.stringify([]));
+
+      const countdownEl = document.getElementById("redirect-countdown");
+      let secondsRemaining = 5;
+
+      const timer = window.setInterval(() => {
+        secondsRemaining -= 1;
+        if (countdownEl) countdownEl.textContent = String(secondsRemaining);
+
+        if (secondsRemaining <= 0) {
+          window.clearInterval(timer);
+          window.location.href = "./index.html";
+        }
+      }, 1000);
+    </script>
+    <script src="./script.js"></script>
+  </body>
+</html>

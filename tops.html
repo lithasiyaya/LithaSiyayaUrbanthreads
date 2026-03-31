@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumi Resale | Tops</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="auth-state-guest">
+    <header class="navbar">
+      <div class="brand"><a href="./index.html">Lumi Resale</a></div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-icon-link" href="./index.html" aria-label="Home">
+          <span class="nav-icon" aria-hidden="true">🏠</span><span>Home</span>
+        </a>
+        <a class="nav-icon-link" href="./cart.html" aria-label="Cart">
+          <span class="nav-icon" aria-hidden="true">🛒</span><span>Cart</span>
+          <span class="cart-count-badge hidden" data-cart-count>0</span>
+        </a>
+      </nav>
+      <div class="navbar-actions">
+        <button class="sidebar-toggle" type="button" aria-expanded="true">Hide Menu</button>
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark mode</button>
+        <button type="button" class="auth-nav-btn auth-guest-only" data-auth-open="login">Log in</button>
+        <button class="cta-button">Sell Your Clothes</button>
+        <div class="user-menu">
+          <button
+            class="user-button"
+            type="button"
+            data-user-button
+            aria-haspopup="menu"
+            aria-expanded="false"
+          >
+            User ▾
+          </button>
+          <div class="user-dropdown" data-user-dropdown role="menu" aria-label="User menu">
+            <button type="button" role="menuitem" class="auth-guest-only" data-auth-open="login">Log in</button>
+            <button type="button" role="menuitem" class="auth-user-only" data-auth-signout>Sign out</button>
+            <a role="menuitem" href="./index.html#orders">View Orders</a>
+            <a role="menuitem" href="./index.html#account">Account Info</a>
+            <a role="menuitem" href="./index.html#sell">Sell Your Clothes</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar" aria-label="Shop categories">
+        <h2>Shop Categories</h2>
+        <ul>
+          <li><a href="./tops.html">Tops</a></li>
+          <li><a href="./bottoms.html">Bottoms</a></li>
+          <li><a href="./jackets.html">Jackets</a></li>
+          <li><a href="./shoes.html">Shoes</a></li>
+          <li><a href="./accessories.html">Accessories</a></li>
+        </ul>
+      </aside>
+
+      <section class="shop">
+        <a class="back-link" href="./index.html">&larr; Back to all categories</a>
+        <div class="section-header">
+          <h1>Tops</h1>
+          <p>Starter products for your Tops category.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Tops assets/Black Hole Graphic Black T-Shirt.jfif"
+              alt="Black Hole Graphic Design Black T-Shirt_ Science."
+            />
+            <h3 class="product-name">Black Hole Graphic Tee</h3>
+            <p class="product-meta">
+              Black Hole Graphic Design Black T-Shirt_ Science.
+            </p>
+            <p class="product-price">$18.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Tops assets/Marvel Spider-Man_ Across The Spider-Verse Spider-Punk T-Shirt _ Hot Topic.jfif"
+              alt="Marvel Spider-Man_ Across The Spider-Verse Spider-Punk T-Shirt _ Hot Topic"
+            />
+            <h3 class="product-name">Spider-Punk Graphic Tee</h3>
+            <p class="product-meta">
+              Marvel Spider-Man_ Across The Spider-Verse Spider-Punk T-Shirt _ Hot Topic
+            </p>
+            <p class="product-price">$22.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Tops assets/Chrome Hearts T-shirt.jfif"
+              alt="Men'S Floral Print Round Neck T-Shirt"
+            />
+            <h3 class="product-name">Chrome Hearts T-shirt</h3>
+            <p class="product-meta">
+              Men'S Floral Print Round Neck T-Shirt
+            </p>
+            <p class="product-price">$20.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Tops assets/Plus Graphic Pattern Drop Shoulder Sweater.jfif"
+              alt="Plus Graphic Pattern Drop Shoulder Sweater"
+            />
+            <h3 class="product-name">Graphic Drop Shoulder Sweater</h3>
+            <p class="product-meta">
+              Plus Graphic Pattern Drop Shoulder Sweater
+            </p>
+            <p class="product-price">$32.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Tops assets/Plus Size Men's Contrast Color Round Neck Casual Loose T-Shirt.jfif"
+              alt="Plus Size Men's Contrast Color Round Neck Casual Loose T-Shirt"
+            />
+            <h3 class="product-name">Contrast Color Loose Tee</h3>
+            <p class="product-meta">
+              Plus Size Men's Contrast Color Round Neck Casual Loose T-Shirt
+            </p>
+            <p class="product-price">$24.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Tops assets/I’m not a big fan of the government by @quoted_la.jfif"
+              alt="Tee - I'm not a big fan of the government by @quoted_la"
+            />
+            <h3 class="product-name">Statement Graphic Tee</h3>
+            <p class="product-meta">
+              Tee - I'm not a big fan of the government by @quoted_la
+            </p>
+            <p class="product-price">$19.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Tops assets/Men'S Floral Print Round Neck T-Shirt.jfif"
+              alt="2025 Fashion Trend Foam Printing Loose T-Shirt Y2K Hop Streetwear    Men's And Women's Jacket Casual Top 1 HZ1208 - Green Shorts _ XL"
+            />
+            <h3 class="product-name">Y2K Foam Tee</h3>
+            <p class="product-meta">
+              2025 Fashion Trend Foam Printing Loose T-Shirt Y2K Hop Streetwear    Men's And Women's Jacket Casual Top 1 HZ1208 - Green Shorts _ XL
+            </p>
+            <p class="product-price">$26.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Tops assets/Vetemens Gothic T-shirt.jfif"
+              alt="download"
+            />
+            <h3 class="product-name">Vetemens Gothic T-shirt</h3>
+            <p class="product-meta">
+              
+            </p>
+            <p class="product-price">$28.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+    <script type="module" src="./auth.js"></script>
+  </body>
+</html>

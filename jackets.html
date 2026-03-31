@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumi Resale | Jackets</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="auth-state-guest">
+    <header class="navbar">
+      <div class="brand"><a href="./index.html">Lumi Resale</a></div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-icon-link" href="./index.html" aria-label="Home">
+          <span class="nav-icon" aria-hidden="true">🏠</span><span>Home</span>
+        </a>
+        <a class="nav-icon-link" href="./cart.html" aria-label="Cart">
+          <span class="nav-icon" aria-hidden="true">🛒</span><span>Cart</span>
+          <span class="cart-count-badge hidden" data-cart-count>0</span>
+        </a>
+      </nav>
+      <div class="navbar-actions">
+        <button class="sidebar-toggle" type="button" aria-expanded="true">Hide Menu</button>
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark mode</button>
+        <button type="button" class="auth-nav-btn auth-guest-only" data-auth-open="login">Log in</button>
+        <button class="cta-button">Sell Your Clothes</button>
+        <div class="user-menu">
+          <button
+            class="user-button"
+            type="button"
+            data-user-button
+            aria-haspopup="menu"
+            aria-expanded="false"
+          >
+            User ▾
+          </button>
+          <div class="user-dropdown" data-user-dropdown role="menu" aria-label="User menu">
+            <button type="button" role="menuitem" class="auth-guest-only" data-auth-open="login">Log in</button>
+            <button type="button" role="menuitem" class="auth-user-only" data-auth-signout>Sign out</button>
+            <a role="menuitem" href="./index.html#orders">View Orders</a>
+            <a role="menuitem" href="./index.html#account">Account Info</a>
+            <a role="menuitem" href="./index.html#sell">Sell Your Clothes</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar" aria-label="Shop categories">
+        <h2>Shop Categories</h2>
+        <ul>
+          <li><a href="./tops.html">Tops</a></li>
+          <li><a href="./bottoms.html">Bottoms</a></li>
+          <li><a href="./jackets.html">Jackets</a></li>
+          <li><a href="./shoes.html">Shoes</a></li>
+          <li><a href="./accessories.html">Accessories</a></li>
+        </ul>
+      </aside>
+
+      <section class="shop">
+        <a class="back-link" href="./index.html">&larr; Back to all categories</a>
+        <div class="section-header">
+          <h1>Jackets</h1>
+          <p>Starter products for your Jackets category.</p>
+        </div>
+
+        <div class="product-grid">
+          <div id="products-container"></div>
+          
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Jackets assets/Addidas Sports Fleece Jacket.jfif"
+              alt="Addidas Sports Fleece Jacket"
+            />
+            <h3 class="product-name">Adidas Sports Fleece Jacket</h3>
+            <p class="product-meta">
+              Addidas Sports Fleece Jacket
+            </p>
+            <p class="product-price">$42.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Jackets assets/AMIRI MA Core hoodie - Black.jfif"
+              alt="AMIRI MA Core hoodie - Black"
+            />
+            <h3 class="product-name">AMIRI MA Core Hoodie</h3>
+            <p class="product-meta">
+              AMIRI MA Core hoodie - Black
+            </p>
+            <p class="product-price">$120.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Jackets assets/Design for sale.jfif"
+              alt="Design for sale"
+            />
+            <h3 class="product-name">Graphic Bomber Jacket</h3>
+            <p class="product-meta">
+              Design for sale
+            </p>
+            <p class="product-price">$60.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Jackets assets/Faux Fur Lined Acid Wash Bomber.jfif"
+              alt="Faux Fur Lined Acid Wash Bomber"
+            />
+            <h3 class="product-name">Faux Fur Acid Wash Bomber</h3>
+            <p class="product-meta">
+              Faux Fur Lined Acid Wash Bomber
+            </p>
+            <p class="product-price">$75.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Jackets assets/McLaren Bomber Black Jacket _.jfif"
+              alt="McLaren Bomber Black Jacket _"
+            />
+            <h3 class="product-name">McLaren Black Bomber</h3>
+            <p class="product-meta">
+              McLaren Bomber Black Jacket _
+            </p>
+            <p class="product-price">$110.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Jackets assets/Men's Solid Color Hoodie Jacket  Casual Zip-Up.jfif"
+              alt="Men's Solid Color Hoodie Jacket  Casual Zip-Up"
+            />
+            <h3 class="product-name">Solid Color Zip-Up Hoodie</h3>
+            <p class="product-meta">
+              Men's Solid Color Hoodie Jacket  Casual Zip-Up
+            </p>
+            <p class="product-price">$38.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Jackets assets/Rebla Sports Jacket.jfif"
+              alt="Rebla Sports Jacket"
+            />
+            <h3 class="product-name">Rebla Sports Jacket</h3>
+            <p class="product-meta">
+              Rebla Sports Jacket
+            </p>
+            <p class="product-price">$58.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Jackets assets/York _ Herren Weinlese Jacke.jfif"
+              alt="York _ Herren Weinlese Jacke"
+            />
+            <h3 class="product-name">York Vintage Jacket</h3>
+            <p class="product-meta">
+              York _ Herren Weinlese Jacke
+            </p>
+            <p class="product-price">$64.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Jackets assets/ZARA Unisex Fur Bomber.jfif"
+              alt="ZARA Unisex Fur Bomber"
+            />
+            <h3 class="product-name">ZARA Fur Bomber</h3>
+            <p class="product-meta">
+              ZARA Unisex Fur Bomber
+            </p>
+            <p class="product-price">$80.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+    <script type="module" src="./auth.js"></script>
+  </body>
+</html>

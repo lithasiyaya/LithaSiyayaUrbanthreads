@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumi Resale | Bottoms</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="auth-state-guest">
+    <header class="navbar">
+      <div class="brand"><a href="./index.html">Lumi Resale</a></div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-icon-link" href="./index.html" aria-label="Home">
+          <span class="nav-icon" aria-hidden="true">🏠</span><span>Home</span>
+        </a>
+        <a class="nav-icon-link" href="./cart.html" aria-label="Cart">
+          <span class="nav-icon" aria-hidden="true">🛒</span><span>Cart</span>
+          <span class="cart-count-badge hidden" data-cart-count>0</span>
+        </a>
+      </nav>
+      <div class="navbar-actions">
+        <button class="sidebar-toggle" type="button" aria-expanded="true">Hide Menu</button>
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark mode</button>
+        <button type="button" class="auth-nav-btn auth-guest-only" data-auth-open="login">Log in</button>
+        <button class="cta-button">Sell Your Clothes</button>
+        <div class="user-menu">
+          <button
+            class="user-button"
+            type="button"
+            data-user-button
+            aria-haspopup="menu"
+            aria-expanded="false"
+          >
+            User ▾
+          </button>
+          <div class="user-dropdown" data-user-dropdown role="menu" aria-label="User menu">
+            <button type="button" role="menuitem" class="auth-guest-only" data-auth-open="login">Log in</button>
+            <button type="button" role="menuitem" class="auth-user-only" data-auth-signout>Sign out</button>
+            <a role="menuitem" href="./index.html#orders">View Orders</a>
+            <a role="menuitem" href="./index.html#account">Account Info</a>
+            <a role="menuitem" href="./index.html#sell">Sell Your Clothes</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar" aria-label="Shop categories">
+        <h2>Shop Categories</h2>
+        <ul>
+          <li><a href="./tops.html">Tops</a></li>
+          <li><a href="./bottoms.html">Bottoms</a></li>
+          <li><a href="./jackets.html">Jackets</a></li>
+          <li><a href="./shoes.html">Shoes</a></li>
+          <li><a href="./accessories.html">Accessories</a></li>
+        </ul>
+      </aside>
+
+      <section class="shop">
+        <a class="back-link" href="./index.html">&larr; Back to all categories</a>
+        <div class="section-header">
+          <h1>Bottoms</h1>
+          <p>Starter products for your Bottoms category.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Bottoms assets/BOWSTONS JEANS - RAW DENIM.jfif"
+              alt="BOWSTONS JEANS - RAW DENIM"
+            />
+            <h3 class="product-name">Bowstons Raw Denim Jeans</h3>
+            <p class="product-meta">
+              BOWSTONS JEANS - RAW DENIM
+            </p>
+            <p class="product-price">$40.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Bottoms assets/Calças Jeans Flare Retas Retros.jfif"
+              alt="Calças Jeans Flare Retas Retro"
+            />
+            <h3 class="product-name">Retro Flare Jeans</h3>
+            <p class="product-meta">
+              Calças Jeans Flare Retas Retro
+            </p>
+            <p class="product-price">$38.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Bottoms assets/Heren Distressed Eyelet Lace-Up Flared Jeans.jfif"
+              alt="Heren Distressed Eyelet Lace-Up Flared Jeans"
+            />
+            <h3 class="product-name">Distressed Eyelet Flare Jeans</h3>
+            <p class="product-meta">
+              Heren Distressed Eyelet Lace-Up Flared Jeans
+            </p>
+            <p class="product-price">$42.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Bottoms assets/Herren Jeans mit Strass-Flammen-Muster und weitem Bein.jfif"
+              alt="Herren Jeans mit Strass-Flammen-Muster und weitem Bein"
+            />
+            <h3 class="product-name">Rhinestone Flame Wide-Leg Jeans</h3>
+            <p class="product-meta">
+              Herren Jeans mit Strass-Flammen-Muster und weitem Bein
+            </p>
+            <p class="product-price">$44.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Bottoms assets/Jaded London Men's Jeans.jfif"
+              alt="Jaded London Men's Jeans"
+            />
+            <h3 class="product-name">Jaded London Jeans</h3>
+            <p class="product-meta">
+              Jaded London Men's Jeans
+            </p>
+            <p class="product-price">$48.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Bottoms assets/PRIME Baggy Rigaro Jeans.jfif"
+              alt="PRIME Baggy Rigaro Jeans"
+            />
+            <h3 class="product-name">Prime Baggy Rigaro Jeans</h3>
+            <p class="product-meta">
+              PRIME Baggy Rigaro Jeans
+            </p>
+            <p class="product-price">$36.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Bottoms assets/Unisex Harajuku Denim Streetwear Baggy Jeans.jfif"
+              alt="Vamtac Unisex Harajuku Hip Hop Denim Pants Men Streetwear Baggy Jeans Casual Loose Vintage Wash Pants Trousers"
+            />
+            <h3 class="product-name">Vamtac Harajuku Baggy Denim</h3>
+            <p class="product-meta">
+              Unisex Harajuku Hip Hop Denim Pants Men Streetwear Baggy Jeans Casual Loose Vintage Wash Pants Trousers
+            </p>
+            <p class="product-price">$46.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Bottoms assets/Y2K Distressed Retro Embroidery Jeans - Rusty _ XXL.jfif"
+              alt="Y2K Distressed Retro Embroidery Jeans - Rusty _ XXL"
+            />
+            <h3 class="product-name">Y2K Retro Embroidered Jeans</h3>
+            <p class="product-meta">
+              Y2K Distressed Retro Embroidery Jeans - Rusty _ XXL
+            </p>
+            <p class="product-price">$50.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+    <script type="module" src="./auth.js"></script>
+  </body>
+</html>

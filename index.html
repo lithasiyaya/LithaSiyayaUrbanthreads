@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumi Resale | Online Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="auth-state-guest">
+    <header class="navbar">
+      <div class="brand">Lumi Resale</div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-icon-link" href="./index.html" aria-label="Home">
+          <span class="nav-icon" aria-hidden="true">🏠</span><span>Home</span>
+        </a>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-icon-link" href="./cart.html" aria-label="Cart">
+          <span class="nav-icon" aria-hidden="true">🛒</span><span>Cart</span>
+          <span class="cart-count-badge hidden" data-cart-count>0</span>
+        </a>
+      </nav>
+      <div class="navbar-actions">
+        <button class="sidebar-toggle" type="button" aria-expanded="true">Hide Menu</button>
+        <button class="theme-toggle auth-state-guest-only" type="button" data-theme-toggle>Dark mode</button>
+         <a href="login.html" type="button" role="menuitem" class="auth-guest-only" data-auth-open="login">Log in</a>
+        <div class="user-menu">
+          <button
+            class="user-button"
+            type="button"
+            data-user-button
+            aria-haspopup="menu"
+            aria-expanded="false"
+          >
+            User ▾
+          </button>
+          <div class="user-dropdown" data-user-dropdown role="menu" aria-label="User menu">
+            <a href="login.html" type="button" role="menuitem" class="auth-guest-only" data-auth-open="login">Log in</a>
+            <button type="button" role="menuitem" class="auth-user-only signout-button" data-auth-signout>Sign out</button>
+            <a role="menuitem" href="#orders">View Orders</a>
+            <a role="menuitem" href="#account">Account Info</a>
+            <a role="menuitem" href="#sell">Sell Your Clothes</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar" aria-label="Shop filters">
+        <h2>Shop Categories</h2>
+        <ul>
+          <li><a href="./tops.html">Tops</a></li>
+          <li><a href="./bottoms.html">Bottoms</a></li>
+          <li><a href="./jackets.html">Jackets</a></li>
+          <li><a href="./shoes.html">Shoes</a></li>
+          <li><a href="./accessories.html">Accessories</a></li>
+        </ul>
+
+        <h3>Condition</h3>
+        <label><input type="checkbox" /> Like New</label>
+        <label><input type="checkbox" /> Excellent</label>
+        <label><input type="checkbox" /> Good</label>
+      </aside>
+
+      <section class="shop" id="shop">
+        <div class="section-header">
+          <h1>Resell Shop</h1>
+          <p>Browse curated second-hand fashion by category.</p>
+        </div>
+
+        <div class="category-grid">
+
+          <article class="category-card" id="tops">
+            <div>
+            <h2>Tops</h2>
+            <p>Tees, blouses, sweaters, and statement layers.</p>
+            <a class="view-link" href="./tops.html">View Tops</a>
+            </div>
+
+            <img class="product-image" src="ASSETS/Tops assets/Vetemens Gothic T-shirt.jfif" alt="">
+
+          </article>
+
+          <article class="category-card" id="bottoms">
+            <div>
+            <h2>Bottoms</h2>
+            <p>Denim, trousers, skirts, and everyday staples.</p>
+            <a class="view-link" href="./bottoms.html">View Bottoms</a>  
+            </div>
+
+            <img class="product-image" src="ASSETS/Bottoms assets/Jaded London Men's Jeans.jfif" alt="">
+
+          </article>
+
+          <article class="category-card" id="jackets">
+
+            <div>
+            <h2>Jackets</h2>
+            <p>Vintage outerwear, bombers, coats, and puffers.</p>
+            <a class="view-link" href="./jackets.html">View Jackets</a>
+            </div>
+
+            <img class="product-image" src="ASSETS/Jackets assets/Faux Fur Lined Acid Wash Bomber.jfif" alt="">
+
+          </article>
+
+          <article class="category-card" id="shoes">
+            <div>
+            <h2>Shoes</h2>
+            <p>Sneakers, boots, loafers, and streetwear picks.</p>
+            <a class="view-link" href="./shoes.html">View Shoes</a>
+            </div>
+
+            <img class="product-image" src="ASSETS/Shoes Assets/Louis Vuitton Skate Trainer Black Swarovski Monogran.jfif" alt="">
+
+          </article>
+
+          <article class="category-card" id="accessories">
+            <div>
+            <h2>Accessories</h2>
+            <p>Bags, caps, belts, jewelry, and finishing touches.</p>
+            <a class="view-link" href="./accessories.html">View Accessories</a>
+            </div>
+
+            <img class="product-image" src="ASSETS/Accessories assets/_Chrome Hearts Tourmaline & Diamond Cross Bead Bracelet.jfif" alt="">
+
+
+          </article>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+    <script src="bundle.js"></script>
+  </body>
+</html>

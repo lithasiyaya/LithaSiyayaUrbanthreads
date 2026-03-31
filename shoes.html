@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumi Resale | Shoes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="auth-state-guest">
+    <header class="navbar">
+      <div class="brand"><a href="./index.html">Lumi Resale</a></div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-icon-link" href="./index.html" aria-label="Home">
+          <span class="nav-icon" aria-hidden="true">🏠</span><span>Home</span>
+        </a>
+        <a class="nav-icon-link" href="./cart.html" aria-label="Cart">
+          <span class="nav-icon" aria-hidden="true">🛒</span><span>Cart</span>
+          <span class="cart-count-badge hidden" data-cart-count>0</span>
+        </a>
+      </nav>
+      <div class="navbar-actions">
+        <button class="sidebar-toggle" type="button" aria-expanded="true">Hide Menu</button>
+        <button class="theme-toggle" type="button" data-theme-toggle>Dark mode</button>
+        <button type="button" class="auth-nav-btn auth-guest-only" data-auth-open="login">Log in</button>
+        <button class="cta-button">Sell Your Clothes</button>
+        <div class="user-menu">
+          <button
+            class="user-button"
+            type="button"
+            data-user-button
+            aria-haspopup="menu"
+            aria-expanded="false"
+          >
+            User ▾
+          </button>
+          <div class="user-dropdown" data-user-dropdown role="menu" aria-label="User menu">
+            <button type="button" role="menuitem" class="auth-guest-only" data-auth-open="login">Log in</button>
+            <button type="button" role="menuitem" class="auth-user-only" data-auth-signout>Sign out</button>
+            <a role="menuitem" href="./index.html#orders">View Orders</a>
+            <a role="menuitem" href="./index.html#account">Account Info</a>
+            <a role="menuitem" href="./index.html#sell">Sell Your Clothes</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar" aria-label="Shop categories">
+        <h2>Shop Categories</h2>
+        <ul>
+          <li><a href="./tops.html">Tops</a></li>
+          <li><a href="./bottoms.html">Bottoms</a></li>
+          <li><a href="./jackets.html">Jackets</a></li>
+          <li><a href="./shoes.html">Shoes</a></li>
+          <li><a href="./accessories.html">Accessories</a></li>
+        </ul>
+      </aside>
+
+      <section class="shop">
+        <a class="back-link" href="./index.html">&larr; Back to all categories</a>
+        <div class="section-header">
+          <h1>Shoes</h1>
+          <p>Starter products for your Shoes category.</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Shoes Assets/adidas Campus 00s Shoes - Black _ adidas UK.jfif"
+              alt="adidas Campus 00s Shoes - Black _ adidas UK"
+            />
+            <h3 class="product-name">Adidas Campus 00s</h3>
+            <p class="product-meta">
+              adidas Campus 00s Shoes - Black _ adidas UK
+            </p>
+            <p class="product-price">$70.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Shoes Assets/adidas Superstar II Shoes - Black _ adidas Australia.jfif"
+              alt="adidas Superstar II Shoes - Black _ adidas Australia"
+            />
+            <h3 class="product-name">Adidas Superstar II</h3>
+            <p class="product-meta">
+              adidas Superstar II Shoes - Black _ adidas Australia
+            </p>
+            <p class="product-price">$75.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Shoes Assets/Louis Vuitton LV Monogram Blue Denim Sneaker.jfif"
+              alt="Louis Vuitton LV Monogram Blue Denim Sneaker"
+            />
+            <h3 class="product-name">LV Monogram Blue Denim Sneaker</h3>
+            <p class="product-meta">
+              Louis Vuitton LV Monogram Blue Denim Sneaker
+            </p>
+            <p class="product-price">$320.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Shoes Assets/Louis Vuitton Skate Trainer Black Swarovski Monogran.jfif"
+              alt="Louis Vuitton Skate Trainer Black Swarovski Monogran"
+            />
+            <h3 class="product-name">LV Skate Trainer Black Swarovski 2</h3>
+            <p class="product-meta">
+              Louis Vuitton Skate Trainer Black Swarovski Monogran
+            </p>
+            <p class="product-price">$340.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="./ASSETS/Shoes Assets/Louis Vuitton Skate Trainer Black Swarovski Monogran.jfif"
+              alt="The Louis Vuitton Skate Trainer Black Swarovski."
+            />
+            <h3 class="product-name">LV Skate Trainer Black</h3>
+            <p class="product-meta">
+              The Louis Vuitton Skate Trainer Black Swarovski.
+            </p>
+            <p class="product-price">$340.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Shoes Assets/NB Baskets MR530.jfif"
+              alt="NB Baskets MR530"
+            />
+            <h3 class="product-name">New Balance MR530</h3>
+            <p class="product-meta">
+              NB Baskets MR530
+            </p>
+            <p class="product-price">$90.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Shoes Assets/New Balance 9060 _Mushroom Brown_ sneakers.jfif"
+              alt="New Balance 9060 _Mushroom Brown_ sneakers"
+            />
+            <h3 class="product-name">New Balance 9060 Mushroom Brown</h3>
+            <p class="product-meta">
+              New Balance 9060 _Mushroom Brown_ sneakers
+            </p>
+            <p class="product-price">$120.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Shoes Assets/Men's Timberland 18094 6_ Padded-M Boots.jfif"
+              alt="Men's Timberland 18094 6_ Padded-M Boots"
+            />
+            <h3 class="product-name">Timberland Padded-M Boots</h3>
+            <p class="product-meta">
+              Men's Timberland 18094 6_ Padded-M Boots
+            </p>
+            <p class="product-price">$130.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Shoes Assets/Men's Timberland Premium 6-Inch Waterproof Boot.jfif"
+              alt="Men's Timberlandr Premium 6-Inch Waterproof Boot"
+            />
+            <h3 class="product-name">Timberland Premium 6-inch Boots</h3>
+            <p class="product-meta">
+              Men's Timberlandr Premium 6-Inch Waterproof Boot
+            </p>
+            <p class="product-price">$145.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Shoes Assets/Nike x Louis Vuitton Air Force 1 Low sneakers.jfif"
+              alt="Nike x Louis Vuitton Air Force 1 Low sneakers"
+            />
+            <h3 class="product-name">Nike x LV Air Force 1 Low</h3>
+            <p class="product-meta">
+              Nike x Louis Vuitton Air Force 1 Low sneakers
+            </p>
+            <p class="product-price">$380.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Shoes Assets/Converse Chuck 70 Vintage Canvas - 4.jfif"
+              alt="Converse Chuck 70 Vintage Canvas - 4"
+            />
+            <h3 class="product-name">Converse Chuck 70 Vintage</h3>
+            <p class="product-meta">
+              Converse Chuck 70 Vintage Canvas - 4
+            </p>
+            <p class="product-price">$85.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="./ASSETS/Shoes Assets/Rick Owens - Jumbo-lace leather low-top.jfif"
+              alt="Rick Owens - Jumbo-lace leather low-top sneakers Men (Black)"
+            />
+            <h3 class="product-name">Rick Owens Jumbo-Lace Low</h3>
+            <p class="product-meta">
+              Rick Owens - Jumbo-lace leather low-top sneakers 
+            </p>
+            <p class="product-price">$260.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+
+          <article class="product-card">
+            <img
+              class="product-image"
+              src="ASSETS/Shoes Assets/Rick Owens - Le sneaker bas cuir.jfif"
+              alt="Rick Owens - Le sneaker bas cuir m�galacets Homme (Homme, Noir)"
+            />
+            <h3 class="product-name">Rick Owens Mega-Lace Low</h3>
+            <p class="product-meta">
+              Rick Owens - Le sneaker bas cuir Mega-Lace Low
+            </p>
+            <p class="product-price">$265.00</p>
+            <button type="button" class="add-to-cart-btn">Add to cart</button>
+          </article>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+    <script type="module" src="./auth.js"></script>
+  </body>
+</html>
